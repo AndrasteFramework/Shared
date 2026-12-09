@@ -1,0 +1,10 @@
+﻿{
+  "slug": "my-cool-mod",
+  "name": "My ©ool mod",
+  "displayVersion": "0.0.1-beta-alpha-R23v10@deadbeef",
+  "authors": ["me", "myself", "I"],
+  "description": "This mod does things",
+  "configurations":
+  {
+  }
+}

@@ -1,0 +1,24 @@
+﻿{
+  "slug": "builtin-vfs-test",
+  "name": "My ©ool mod",
+  "displayVersion": "0.0.1-beta-alpha-R23v10@deadbeef",
+  "authors": ["me", "myself", "I"],
+  "description": "This mod does things",
+  "configurations":
+  {
+    "default":
+    {
+      "features": {
+        "andraste.builtin.vfs": {
+          "directories": [
+            "mod-contents/default/"
+          ],
+          "files": {
+            "textures/cool-texture.png": "mod-contents/special/cool-texture.png",
+            "textures/texture-not-found.png": "INTENTIONAL"
+          }
+        }
+      }
+    }
+  }
+}
